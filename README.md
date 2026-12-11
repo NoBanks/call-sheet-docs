@@ -54,7 +54,7 @@ Tools: `get-breakdown`, `check-shoot-day`, `list-proposals` and `propose-element
 2. Choose your site. Under **Other**, select **Call Sheet**, then **Next**.
 3. Read the terms, enter any connector name, and select **Connect**. There are no credentials to enter.
 
-The connector sends the production, each scene and each shoot day to the Teamwork Graph, so Rovo Search and Chat can find them. It never sends script text, addresses, hospitals, call times or notes. If your site shows "Rovo is disabled on this site", the connector cannot be added there.
+The connector sends the production, each scene, each shoot day and accepted department items to the Teamwork Graph. It never sends script text, addresses, hospitals, call times or notes. If your site shows "Rovo is disabled on this site", the connector cannot be added there.
 
 ## Known limits
 
